@@ -8,7 +8,7 @@ aliases:
 
 ## Standard Weapons
 
-The standard weapons from the *Player's Handbook*, with their prices converted to cryptopoints. Their rules and properties are unchanged.
+The standard weapons from the *Player's Handbook*, with their prices converted to cryptopoints. Their rules and properties are unchanged. The stun gun and shock baton are additions to this world; see [[#Special Melee Weapons]].
 
 ### Simple Melee Weapons
 
@@ -24,6 +24,7 @@ The standard weapons from the *Player's Handbook*, with their prices converted t
 | Quarterstaff | 20 | 1d6 bludgeoning | 4 lb. | Versatile (1d8) | 1 |
 | Sickle | 100 | 1d4 slashing | 2 lb. | Light | 1 |
 | Spear | 100 | 1d6 piercing | 3 lb. | Thrown (range 20/60), versatile (1d8) | 1 |
+| Stun Gun | 300 | 1d6 lightning | 1 lb. | Special | 1 |
 
 ### Simple Ranged Weapons
 
@@ -51,6 +52,7 @@ The standard weapons from the *Player's Handbook*, with their prices converted t
 | Pike        | 500       | 1d10 piercing   | 18 lb. | Heavy, reach, two-handed              | 3             |
 | Rapier      | 2,500     | 1d8 piercing    | 2 lb.  | Finesse                               | 2             |
 | Scimitar    | 2,500     | 1d6 slashing    | 3 lb.  | Finesse, light                        | 2             |
+| Shock Baton | 800       | 1d8 lightning   | 2 lb.  | Special                               | 2             |
 | Shortsword  | 1,000     | 1d6 piercing    | 2 lb.  | Finesse, light                        | 2             |
 | Trident     | 500       | 1d6 piercing    | 4 lb.  | Thrown (range 20/60), versatile (1d8) | 2             |
 | War pick    | 500       | 1d8 piercing    | 2 lb.  | -                                     | 2             |
@@ -66,6 +68,12 @@ The standard weapons from the *Player's Handbook*, with their prices converted t
 | Crossbow, heavy | 5,000     | 1d10 piercing | 18 lb. | Ammunition (range 100/400), heavy, loading, two-handed | 3             |
 | Longbow         | 5,000     | 1d8 piercing  | 2 lb.  | Ammunition (range 150/600), heavy, two-handed          | 3             |
 | Net             | 100       | -             | 3 lb.  | Special, thrown (range 5/15)                           | 2             |
+
+### Special Melee Weapons
+
+Stun guns and shock batons deliver a powerful electric jolt, and are often carried by security guards and police who need to bring a target in alive. These weapons have the following special rule:
+
+**Stun Gun and Shock Baton.** When an attack with this weapon reduces a creature to 0 hit points, the creature is automatically stabilized. Additionally, when you hit a creature with this weapon, you can choose to deal no damage and instead make the target unable to take reactions until the start of its next turn.
 
 ## Firearms
 
@@ -133,10 +141,10 @@ In addition to the simple and martial weapon proficiencies, certain classes gain
 
 Some weapons are restricted military hardware that isn't sold on the open market. These weapons can only be acquired at the DM's discretion, such as through black market contacts, faction rewards, or salvage from the people carrying them. They are martial firearms, but unlike other weapons, they can't take [[Weapon Upgrades|modifications]].
 
-| Weapon | Cost (cp) | Damage | Weight | Ammo | Properties |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| Flamethrower | 10,000 | 2d6 fire | 25 lb. | Fuel | Ammunition (range 30/90), heavy, reload (3, action), two-handed, strength 13 (see below) |
-| Rocket Launcher | 15,000 | 3d6 piercing + 3d6 thunder | 20 lb. | Rockets (1,000 cp each) | Ammunition (range 120/480), heavy, reload (1, action), two-handed, strength 13 (see below) |
+| Weapon          | Cost (cp) | Damage                     | Weight | Ammo                    | Properties                                                                                 |
+| :-------------- | :-------- | :------------------------- | :----- | :---------------------- | :----------------------------------------------------------------------------------------- |
+| Flamethrower    | 10,000    | 2d6 fire                   | 25 lb. | Fuel                    | Ammunition (range 30/90), heavy, reload (3, action), two-handed, strength 13 (see below)   |
+| Rocket Launcher | 15,000    | 3d6 piercing + 3d6 thunder | 20 lb. | Rockets (1,000 cp each) | Ammunition (range 120/480), heavy, reload (1, action), two-handed, strength 13 (see below) |
 
 ### Flamethrower
 

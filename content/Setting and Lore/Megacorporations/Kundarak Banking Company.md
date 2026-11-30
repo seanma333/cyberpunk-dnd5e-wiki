@@ -38,6 +38,8 @@ As a **universal bank**, KBC offers:
 
 Its security division is the **gold standard** for vault protection, server encryption, and high-value asset transport. Some of the world’s most sensitive and dangerous items—both physical and digital—are held within KBC-secured facilities.
 
+In a cryptocurrency-based economy, Kundarak provides custody for customers’ digital assets, processes high-value settlements and exchanges, and may extend credit against assets held in its vaults. The company does not control decentralized currencies; its influence comes from securing the assets and financial services that people and institutions rely on. Kundarak also issues digital tokens representing deposits held at the bank. These tokens are claims on Kundarak, distinct from independent cryptocurrencies.
+
 ## Trust, Neutrality & Oversight
 Kundarak’s business depends on clients believing that deposits, debts, and secrets will survive political upheaval. Its security services reinforce that promise, while its loans give the bank influence over the institutions it serves. The board accord among the thirteen megacorporations is meant to keep that influence balanced. Morrikan Irongate’s appointment and the Kundarak Clan’s succession dispute test whether the company can remain publicly neutral while its own legacy is contested.
 

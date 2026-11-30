@@ -6,6 +6,10 @@ While some might dip their toes in the pool of the internet, others embrace it a
 
 With **Hacker's Tools**, a hacker can attempt to hack an electronic device (such as a digital lock, a computer terminal, a camera, or a server) within 5 feet of them as an action if they are able to connect to it either wirelessly or through a data port. If the hacker also has a **[[Gear|Wireless Transceiver]]**, they can wirelessly connect to the device from 60 feet away, as long as they can see it.
 
+## Hacker's Tools Proficiency
+
+When your class gives you proficiency with thieves' tools, such as the rogue's or artificer's starting proficiencies (including when you multiclass into one of those classes), you can choose to gain proficiency with Hacker's Tools instead. You make this choice when you gain the proficiency. This option doesn't apply to proficiency with thieves' tools gained from a background.
+
 ## Security Layers
 
 Most systems worth hacking are protected by one or more **security layers**, much like the multi-factor authentication on a corporate account. To gain access to a system, you must get past each of its layers, one at a time and in order.

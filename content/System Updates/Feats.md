@@ -41,7 +41,7 @@ You know engines inside and out, and you can keep a ride running on little more 
 * When you install a [[Vehicles#Modding a Vehicle|mod]] on a vehicle, the mod's price is reduced by 25%. In addition, when you make a Mechanic's Tools check to install mods, you can install at least one mod that day, regardless of the result.  
 * **Field Repair.** During a short rest, you can spend at least 1 hour working on a vehicle with Mechanic's Tools. At the end of the rest, the vehicle regains a number of hit points equal to 2d8 + your character level. This can't restore hit points to a vehicle that has 0 hit points.
 
-## Gunslinger
+## Gunner
 
 *This feat replaces the Gunner feat from Tasha's Cauldron of Everything.*
 
@@ -79,6 +79,16 @@ Your music doesn't just entertain a crowd; it moves them, hypes them up, and mak
 
 * **Encore.** You can spend 10 minutes performing with a musical instrument you are proficient with. When you do, choose up to six friendly creatures (which can include yourself) within 30 feet of you that heard the entire performance. Each creature gains temporary hit points equal to your character level + your Charisma modifier. A creature can't gain temporary hit points from this feat again until it finishes a short or long rest.  
 * **Stage Presence.** You have advantage on Charisma (Performance) checks made while playing a musical instrument you are proficient with. You also have advantage on Charisma (Persuasion) checks against creatures that watched you perform within the last hour.
+
+## Sharpshooter
+
+*This feat replaces the Sharpshooter feat from the Player's Handbook.*
+
+You have mastered ranged weapons and can make shots that others find difficult. You gain the following benefits:
+
+* The normal range and long range of ranged weapons you are proficient with each increase by 30 feet. This increase applies after any other changes to the weapon's range.  
+* When you make a ranged weapon attack, a target with three-quarters cover is treated as having half cover instead.  
+* Before you make an attack with a ranged weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage.
 
 ## Street Samurai
 

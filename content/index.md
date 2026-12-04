@@ -15,4 +15,4 @@ General rules changes for playing 5e in a cyberpunk world: armor, firearms, weap
 The story of Ryse and Zeal City: the Mana Wars, the city's districts, the thirteen megacorporations, the criminal underworld, and religion.
 
 ### [[House Rules/index|House Rules]]
-The house rules for this campaign: Power Attacks, flying, rest and recovery, and character options.
+The house rules for this campaign: flying, rest and recovery, and character options.

@@ -19,7 +19,7 @@ A modification that requires a damage type (such as Arc Point, Mono-Edge, or Sie
 | [[#Bayonet\|Bayonet]]                     | 200 cp   | Firearm with the two-handed property                      |
 | [[#Bipod\|Bipod]]                         | 500 cp   | Firearm with the heavy property or a Strength requirement |
 | [[#Carry Strap\|Carry Strap]]             | 100 cp   | Any weapon                                                |
-| [[#Extended Magazine\|Extended Magazine]] | 1,000 cp | Firearm with a reload capacity of 5 or more               |
+| [[#Extended Magazine\|Extended Magazine]] | 1,000 cp | Firearm with a reload capacity of 6 or more               |
 | [[#Scope\|Scope]]                         | 200 cp   | Any ranged weapon                                         |
 | [[#Silencer\|Silencer]]                   | 2,000 cp | Firearm without the Scatter or Mounted property           |
 
@@ -121,8 +121,8 @@ If you haven't moved during this turn, you can brace before attacking. Until the
 
 ## Extended Magazine
 
-*Requirement: Firearm with a reload capacity of 5 or more*  
-As an action, you can attach or detach an extended magazine to a firearm. While it is attached, the firearm's reload capacity increases by half (rounded down). For example, an assault rifle's reload (20) becomes reload (30).
+*Requirement: Firearm with a reload capacity of 6 or more*  
+As an action, you can attach or detach an extended magazine to a firearm. While it is attached, the firearm's reload capacity increases by half. For example, an assault rifle's reload (20) becomes reload (30).
 
 ## High Impact Shots
 

@@ -120,7 +120,7 @@ In addition to the simple and martial weapon proficiencies, certain classes gain
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | Double-barrel Shotgun | 2000 | 2d8 piercing | 8 lb. | Shells | Ammunition (range 40/120), reload (2), scatter, strength 9, two-handed | 2 |
 | Handgun | 1000 | 2d4 piercing | 3 lb. | Bullets | Ammunition (range 60/180), light, reload (10) | 1 |
-| Hunting Rifle | 1700 | 2d6 piercing | 8 lb. | Bullets | Ammunition (range 80/240), reload (5), two-handed | 2 |
+| Hunting Rifle | 1700 | 2d6 piercing | 8 lb. | Bullets | Ammunition (range 80/240), reload (6), two-handed | 2 |
 | Machine Pistol | 1500 | 2d4 piercing | 5 lb. | Bullets | Ammunition (range 30/90), automatic, foregrip, light, reload (10) | 1 |
 | Revolver | 1200 | 2d6 piercing | 3 lb. | Bullets | Ammunition (range 60/180), reload (6) | 1 |
 | Sawed-Off Shotgun | 2000 | 2d8 piercing | 6 lb. | Shells | Ammunition (range 20/60), foregrip, reload (2), scatter, strength 9 | 1 |

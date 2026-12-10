@@ -94,9 +94,9 @@ Immediately after you make a ranged attack by throwing this weapon, it flies bac
 ## Bullet Storm
 
 *Requirement: Firearm with the automatic property*  
-A firmware override disables the weapon's fire-rate limiter, letting it empty its entire magazine in a single, uncontrolled burst.
+A firmware override disables the weapon's fire-rate limiter, letting it unload in a single, uncontrolled burst.
 
-As an action, if this weapon has more than half of its reload capacity remaining, you can empty its magazine in a cone in front of you. The cone's length is equal to half the weapon's normal range. Each creature in the cone must make a Dexterity saving throw (DC 8 + your proficiency bonus + the ability modifier you use for attack rolls with this weapon). A creature takes damage equal to twice the weapon's damage dice on a failed save, or half as much on a successful one. The weapon's magazine is then empty and must be reloaded. Bullet Storm isn't an attack, so effects that modify attack or damage rolls don't apply.
+As an action, you can fire a sustained burst in a cone in front of you, spending at least 10 rounds from the weapon's magazine. You can spend more rounds in increments of 10, up to a number of increments equal to your proficiency bonus. The cone's length is equal to half the weapon's normal range. Each creature in the cone must make a Dexterity saving throw (DC 8 + your proficiency bonus + the ability modifier you use for attack rolls with this weapon). A creature takes damage equal to the weapon's damage dice plus one additional damage die for every 10 rounds spent on a failed save, or half as much on a successful one. Bullet Storm isn't an attack, so effects that modify attack or damage rolls don't apply.
 
 Once you use Bullet Storm, you can't use it again until it recharges. At the start of each of your turns, roll a d6; on a 5 or 6, Bullet Storm recharges. It also recharges when you finish a short or long rest.
 

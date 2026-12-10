@@ -96,9 +96,9 @@ Immediately after you make a ranged attack by throwing this weapon, it flies bac
 *Requirement: Firearm with the automatic property*  
 A firmware override disables the weapon's fire-rate limiter, letting it unload in a single, uncontrolled burst.
 
-As an action, you can fire a sustained burst in a cone in front of you, spending at least 10 rounds from the weapon's magazine. You can spend more rounds in increments of 10, up to a number of increments equal to your proficiency bonus. The cone's length is equal to half the weapon's normal range. Each creature in the cone must make a Dexterity saving throw (DC 8 + your proficiency bonus + the ability modifier you use for attack rolls with this weapon). A creature takes damage equal to the weapon's damage dice plus one additional damage die for every 10 rounds spent on a failed save, or half as much on a successful one. Bullet Storm isn't an attack, so effects that modify attack or damage rolls don't apply.
+As an action, you can fire a number of 10-round bursts from this weapon's magazine, from one burst up to a number of bursts equal to your proficiency bonus, to spray a 30-foot cone. Each creature in the cone must make a Dexterity saving throw (DC 8 + your proficiency bonus + the ability modifier you use for attacks with this weapon). On a failed save, a creature takes the weapon's damage dice plus one extra die per burst, or half as much on a successful one. For example, a submachine gun (2d6) deals 3d6 damage with one burst (10 rounds), or 4d6 with two bursts (20 rounds).
 
-Once you use Bullet Storm, you can't use it again until it recharges. At the start of each of your turns, roll a d6; on a 5 or 6, Bullet Storm recharges. It also recharges when you finish a short or long rest.
+Once you use Bullet Storm, roll a d6 at the start of each of your turns; on a 5 or 6, you can use it again. You can also use it again after you finish a short or long rest.
 
 ## Carry Strap
 

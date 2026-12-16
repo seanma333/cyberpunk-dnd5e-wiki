@@ -8,7 +8,7 @@ Rewires certain connections between your frontal lobe and hippocampus, allowing 
 
 **Tier 1.** You gain a +2 bonus to Intelligence ability checks and Intelligence saving throws. While you have this [[System Updates/Cyberware/index|cyberware]] installed, you gain proficiency with one skill. When you roll initiative, you can make an Intelligence check instead of a Dexterity check.
 
-When you make an ability check or saving throw not using your Intelligence modifier, you can use your Intelligence modifier instead of the original ability. You can't use this ability again until you finish a short or long rest.
+When you make an ability check or saving throw that uses an ability other than Intelligence, you can make it as an Intelligence check or Intelligence saving throw instead. Any skill proficiency that applied to the check still applies. This doesn't apply to rolls that aren't tied to an ability, such as death saving throws. You can't use this ability again until you finish a short or long rest.
 
 **Tier 3.** Previous tier applies, except you gain a +4 bonus to Intelligence ability checks and Intelligence saving throws instead of a +2.
 

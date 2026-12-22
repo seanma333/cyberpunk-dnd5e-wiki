@@ -37,7 +37,7 @@ Character options may come from the following official books:
 | *Mordenkainen Presents: Monsters of the Multiverse* | Yes | - |
 | *Dragonlance: Shadow of the Dragon Queen* | No | Lunar Sorcery only |
 
-Feats and spells may also come from any of these books, except *Dragonlance: Shadow of the Dragon Queen*. The **Strixhaven Initiate**, **Strixhaven Mascot**, and **Lucky** feats are not allowed. Lucky is replaced by [[Rest and Recovery#Rest Points|Rest Points]]. The **Sharpshooter** feat from the *Player's Handbook* and the **Gunner** feat from *Tasha's Cauldron of Everything* are replaced by new versions of [[Feats#Sharpshooter|Sharpshooter]] and [[Feats#Gunner|Gunner]].
+Feats and spells may also come from any of these books, except *Dragonlance: Shadow of the Dragon Queen*. The **Strixhaven Initiate**, **Strixhaven Mascot**, and **Lucky** feats are not allowed. Lucky is replaced by [[Rest and Recovery#Rest Points|Rest Points]]. The **Mage Slayer** and **Sharpshooter** feats from the *Player's Handbook* and the **Gunner** feat from *Tasha's Cauldron of Everything* are replaced by new versions of [[Feats#Gunner|Gunner]], [[Feats#Mage Slayer|Mage Slayer]], and [[Feats#Sharpshooter|Sharpshooter]].
 
 ## Race Selection
 

@@ -4,7 +4,7 @@ aliases:
   - "Vehicle Traits"
 ---
 
-This page describes each of the base vehicles in the [[#Vehicles Table|Vehicles Table]] below, along with any special traits they have. Statistics for each vehicle are listed in the table, and most vehicles in the cyberpunk world are one of these base vehicles with some variety of [[Vehicles#Modding a Vehicle|mods]].
+This page describes each of the base vehicles in the [[#Vehicles Table|Vehicles Table]] below, along with any special traits they have. Statistics for each vehicle are listed in the table, and most vehicles in the cyberpunk world are one of these base vehicles with some variety of [[Vehicle Upgrades|mods]].
 
 ## Vehicles Table
 
@@ -44,7 +44,7 @@ The motorcycle is an icon of the cyberpunk world: fast, loud, and nimble enough 
 
 ### Car
 
-The everyday workhorse of the city's streets, from beat-up sedans to sleek sports cars. A car has no special tricks, but it's cheap, reliable, and has plenty of room for [[Vehicles#Modding a Vehicle|mods]], making it the most common starting point for a custom ride.
+The everyday workhorse of the city's streets, from beat-up sedans to sleek sports cars. A car has no special tricks, but it's cheap, reliable, and has plenty of room for [[Vehicle Upgrades|mods]], making it the most common starting point for a custom ride.
 
 ***Covered.*** The vehicle has an enclosed cabin. Its riders have half cover against attacks from outside the vehicle, or three-quarters cover if they are Small or smaller. While the vehicle has hit points, its riders also have advantage on saving throws against spells that originate outside the vehicle, and take half damage from them (see [[Vehicles#Damage to Riders|Damage to Riders]]).
 

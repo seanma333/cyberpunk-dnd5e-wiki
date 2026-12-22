@@ -27,6 +27,7 @@ With this blending of genres, the majority of character creation and play does n
 - [[Conditions]]
 - [[Vehicles]]
   - [[Vehicle List]]
+  - [[Vehicle Upgrades]]
 - [[Drones]]
 
 ### Character Options

@@ -38,7 +38,7 @@ You are a master at making things explode. You gain the following benefits:
 You know engines inside and out, and you can keep a ride running on little more than spare parts and stubbornness. You gain the following benefits:
 
 * Increase your Strength or Intelligence score by 1, to a maximum of 20.  
-* When you install a [[Vehicles#Modding a Vehicle|mod]] on a vehicle, the mod's price is reduced by 25%. In addition, when you make a Mechanic's Tools check to install mods, you can install at least one mod that day, regardless of the result.  
+* When you install a [[Vehicle Upgrades|mod]] on a vehicle, the mod's price is reduced by 25%. In addition, when you make a Mechanic's Tools check to install mods, you can install at least one mod that day, regardless of the result.  
 * **Field Repair.** During a short rest, you can spend at least 1 hour working on a vehicle with Mechanic's Tools. At the end of the rest, the vehicle regains a number of hit points equal to 2d8 + your character level. This can't restore hit points to a vehicle that has 0 hit points.
 
 ## Gunner
@@ -51,6 +51,17 @@ You have a quick hand and keen eye when employing firearms, granting you the fol
 * You gain proficiency with all firearms.  
 * Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls.  
 * You do not need a free hand to reload a firearm.
+
+## Mage Slayer
+
+*This feat replaces the Mage Slayer feat from the Player's Handbook.*
+
+You have practiced techniques for hunting down and taking out spellcasters. You gain the following benefits:
+
+* Increase your Strength or Dexterity score by 1, to a maximum of 20.  
+* **Witchsight.** You know the location of any creature within 30 feet of you that is concentrating on a spell, even if it is invisible or hidden. You also have advantage on saving throws against spells cast by creatures within 30 feet of you.  
+* **Spell Counterstrike.** When a creature you can see within 30 feet of you casts a spell, you can use your reaction to either make one ranged weapon attack against it, or move up to half your speed toward it without provoking opportunity attacks and then make one melee weapon attack against it if it's within your reach.  
+* **Mana Burn.** When you hit a creature with a [[Weapon Upgrades#Spellbreaker|Spellbreaker]] weapon while it is concentrating on a spell or has cast a spell since the end of your last turn, it takes extra force damage equal to your proficiency bonus.
 
 ## Rigger
 

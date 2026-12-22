@@ -260,7 +260,12 @@ A weapon with a smartgun system installed can link with its user's [[Smartgun Au
 ## Spellbreaker
 
 *Requirement: Non-magical weapon*  
-Spellbreaker technology refers to a special kind of non-magical tech that bypasses the defenses of magic users. If you make an attack with a weapon with the Spellbreaker modification, it ignores AC bonuses, resistances, and immunities from spells (examples: Shield, Blade Ward, Mage Armor, and Stoneskin). Also, when a creature that is concentrating on a spell is damaged by a weapon attack using a spellbreaker weapon or ammunition, it has disadvantage on the saving throw that it makes to maintain its concentration. Attacks with a Spellbreaker weapon count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
+Spellbreaker technology refers to a special kind of non-magical tech that bypasses the defenses of magic users. Attacks with a Spellbreaker weapon gain the following benefits:
+
+- **Spell Piercing.** The attack ignores AC bonuses, resistances, and immunities granted by spells, such as *shield*, *blade ward*, *mage armor*, and *stoneskin*.
+- **Barrier Piercing.** The attack passes through barriers made purely of magical energy, such as *wall of force*, *forcecage*, *resilient sphere*, or *tiny hut*, as if the barrier weren't there, without affecting the barrier. Barriers made of a physical substance, such as *wall of stone* or *wall of ice*, block the attack normally.
+- **Disruption.** When the attack damages a creature that is concentrating on a spell, the creature has disadvantage on the saving throw it makes to maintain concentration.
+- **Magical.** The attack counts as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
 
 Once a weapon is modified with spellbreaker tech, it cannot be enchanted or infused (such as through the Artificer's Item Infusions), or be used as a material component for a spell. A Spellbreaker weapon cannot also have the [[#Mana Capacitor]] modification.
 
